@@ -180,6 +180,37 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
 
 ---
 
+## 📜 Certifications
+
+<img src="./profile/section-band.jpg" width="100%" alt=""/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏅 Full Stack Development</h3>
+      <p><strong>TechCred</strong> — Certificate of Achievement</p>
+      <p>Issued November 7, 2026<br/>
+      Certificate ID: <code>TC-2026-52A92B7FF6</code></p>
+      <p>
+        <img src="https://img.shields.io/badge/VERIFIED-TechCred%20Registry-0E75B6?style=flat-square" alt="Verified"/>
+        <img src="https://img.shields.io/badge/2026-6E40C9?style=flat-square" alt="2026"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Full Stack Development</h3>
+      <p><strong>DecodeLabs</strong> — Virtual Internship Program, Certificate of Completion</p>
+      <p>October 25 – November 25, 2026<br/>
+      Student ID: <code>FSD119271</code></p>
+      <p>
+        <img src="https://img.shields.io/badge/COMPLETED-DecodeLabs-7C3AED?style=flat-square" alt="Completed"/>
+        <img src="https://img.shields.io/badge/2026-6E40C9?style=flat-square" alt="2026"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📊 GitHub Stats
 
 <img src="./profile/section-band.jpg" width="100%" alt=""/>
