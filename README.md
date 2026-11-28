@@ -207,6 +207,15 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📄 Letter of Recommendation</h3>
+      <p><strong>Decode Labs</strong> — recommendation for the Full Stack Development internship, dated November 28, 2026.</p>
+      <p>
+        <a href="./profile/DecodeLabs-Letter-of-Recommendation.pdf"><img src="https://img.shields.io/badge/READ-LETTER-0E75B6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Read letter"/></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
