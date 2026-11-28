@@ -187,7 +187,7 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏅 Full Stack Development</h3>
+      <h3><a href="./profile/TechCred-Certificate-TC-2026-52A92B7FF6.pdf">🏅 Full Stack Development</a></h3>
       <p><strong>TechCred</strong> — Certificate of Achievement</p>
       <p>Issued November 7, 2026<br/>
       Certificate ID: <code>TC-2026-52A92B7FF6</code></p>
@@ -195,15 +195,21 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
         <img src="https://img.shields.io/badge/VERIFIED-TechCred%20Registry-0E75B6?style=flat-square" alt="Verified"/>
         <img src="https://img.shields.io/badge/2026-6E40C9?style=flat-square" alt="2026"/>
       </p>
+      <p>
+        <a href="./profile/TechCred-Certificate-TC-2026-52A92B7FF6.pdf"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0E75B6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View certificate"/></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 Full Stack Development</h3>
+      <h3><a href="./profile/DecodeLabs-Internship-Certificate.pdf">🎓 Full Stack Development</a></h3>
       <p><strong>DecodeLabs</strong> — Virtual Internship Program, Certificate of Completion</p>
       <p>October 25 – November 25, 2026<br/>
       Student ID: <code>FSD119271</code></p>
       <p>
         <img src="https://img.shields.io/badge/COMPLETED-DecodeLabs-7C3AED?style=flat-square" alt="Completed"/>
         <img src="https://img.shields.io/badge/2026-6E40C9?style=flat-square" alt="2026"/>
+      </p>
+      <p>
+        <a href="./profile/DecodeLabs-Internship-Certificate.pdf"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View certificate"/></a>
       </p>
     </td>
   </tr>
