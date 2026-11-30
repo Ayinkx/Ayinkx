@@ -216,7 +216,7 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
     <td width="50%" valign="top">
       <h3><a href="./profile/TechCred-Certificate-TC-2026-52A92B7FF6.pdf">🏅 Full Stack Development</a></h3>
       <p><strong>TechCred</strong> — Certificate of Achievement</p>
-      <p>Issued November 7, 2026<br/>
+      <p>Issued November 7, 2025<br/>
       Certificate ID: <code>TC-2026-52A92B7FF6</code></p>
       <p>
         <img src="https://img.shields.io/badge/VERIFIED-TechCred%20Registry-0E75B6?style=flat-square" alt="Verified"/>
@@ -239,6 +239,22 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
         <a href="./profile/DecodeLabs-Internship-Certificate.pdf"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View certificate"/></a>
       </p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="./profile/TechCred-Certificate-TC-ENR-2026-E4571D4FAB.pdf">📘 Python Programming</a></h3>
+      <p><strong>TechCred</strong> — Certificate of Enrolment</p>
+      <p>Issued February 23, 2020<br/>
+      Certificate ID: <code>TC-ENR-2026-E4571D4FAB</code></p>
+      <p>
+        <img src="https://img.shields.io/badge/ENROLLED-TechCred%20Registry-0E75B6?style=flat-square" alt="Enrolled"/>
+        <img src="https://img.shields.io/badge/2026-6E40C9?style=flat-square" alt="2026"/>
+      </p>
+      <p>
+        <a href="./profile/TechCred-Certificate-TC-ENR-2026-E4571D4FAB.pdf"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0E75B6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View certificate"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
