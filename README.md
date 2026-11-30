@@ -135,6 +135,33 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐕 NovaPaws</h3>
+      <p>Generative dog NFTs on Stellar: a Soroban contract capped at 100 tokens, nine portraits picked from the token id alone, and a React + Freighter app live on testnet.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/Soroban-7C3AED?style=flat-square&logo=stellar&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      </p>
+      <p>
+        <a href="https://ayinkxlab.github.io/novapaws/"><img src="https://img.shields.io/badge/TRY%20IT%20LIVE-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try it live"/></a>
+        <a href="https://github.com/AyinkxLab/novapaws"><img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪐 Stellar/Soroban</h3>
+      <p>An organisation for on-chain apps built in the open: Stellar Seat for event ticketing and resale, LumenRaise for crowdfunding — Soroban contracts with Next.js front ends.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/Stellar-Soroban"><img src="https://img.shields.io/badge/EXPLORE-6E40C9?style=for-the-badge&logo=stellar&logoColor=white" alt="Explore"/></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
