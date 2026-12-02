@@ -63,7 +63,7 @@ jobs:
           theme: tokyonight
 
       - name: Generate activity graph
-        run: python3 scripts/activity_graph.py ${{ github.repository_owner }} profile/activity-graph.svg
+        run: python3 scripts/activity_graph.py ${{ github.repository_owner }} profile/contrib-activity.svg
 
       - name: Generate streak card
         run: python3 scripts/streak.py ${{ github.repository_owner }} profile/streak.svg
