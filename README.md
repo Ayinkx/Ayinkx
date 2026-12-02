@@ -294,7 +294,7 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
 <img src="./profile/section-band.jpg" width="100%" alt=""/>
 
 <div align="center">
-  <img width="92%" src="https://raw.githubusercontent.com/Ayinkx/Ayinkx/main/profile/contrib-activity.svg" alt="Contribution graph"/>
+  <img width="92%" src="./profile/activity-graph.svg" alt="Contribution graph"/>
 </div>
 
 <p align="center">
