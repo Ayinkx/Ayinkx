@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ayinkx&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 131, Total Commits  : 1258, Total PRs: 248, Total Issues: 1048, Contributed to (last year): 65</desc>
+        <desc id="descId">Total Stars Earned: 131, Total Commits  : 1262, Total PRs: 248, Total Issues: 1048, Contributed to (last year): 65</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 46.866834580487264;
+        stroke-dashoffset: 46.81834187595419;
       }
     }
   
