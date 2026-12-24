@@ -35,7 +35,7 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
 - 🎯 **Focus Areas:** Backend Architecture, API Design, Developer Experience, Automated Testing
 - 🚀 **Building:** [Social Autopilot](https://www.socialautopilot.online/) — a live multi-account publishing SaaS for seven platforms, with scheduling, recurring posts, team workspaces and 400+ automated tests
 - 🎮 **Shipped:** [Orbit Runner](https://ayinkxlab.github.io/orbit-runner/) — an installable arcade PWA with orbital movement, slingshot combos, bosses and a daily challenge
-- 🧩 **Contributing:** Stellar / Soroban and Python open source — escrow read views, RTL language support, contract inspection and security tooling
+- 🧩 **Contributing:** Stellar / Soroban and Python open source — escrow read views, Soroban certificate contracts, contract inspection and security tooling
 - 💼 **Open To:** Backend / Python roles and open-source collaboration
 - 📬 **Contact:** olayinkaawal00@gmail.com
 - 🎧 **Music:** [Spotify](https://open.spotify.com/artist/0O1tHOJHa5rUDSIEovYDWK) · [Apple Music](https://music.apple.com/us/artist/ayinkx/1835665778) · [Audiomack](https://audiomack.com/ayinkx)
@@ -159,6 +159,34 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
       </p>
       <p>
         <a href="https://github.com/Stellar-Soroban"><img src="https://img.shields.io/badge/EXPLORE-6E40C9?style=for-the-badge&logo=stellar&logoColor=white" alt="Explore"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎮 Soroban Empires</h3>
+      <p>A fully on-chain turn-based strategy game on Stellar: Soroban contracts in Rust, a TypeScript SDK, a React frontend and a Node.js indexer.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Soroban-7C3AED?style=flat-square&logo=stellar&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/Ayinkx/soroban-empires"><img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔁 Orbit Rebalancer</h3>
+      <p>Automated Stellar portfolio rebalancing powered by Soroban smart contracts and Reflector oracle prices.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Soroban-7C3AED?style=flat-square&logo=stellar&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/Ayinkx/orbit-rebalancer"><img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"/></a>
       </p>
     </td>
   </tr>
@@ -315,12 +343,20 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
   <tr>
     <td width="50%" valign="top">
       <h3>🔗 Contributions</h3>
+      <p><strong>490+ merged pull requests</strong> across Stellar / Soroban repositories.</p>
       <ul>
+        <li><a href="https://github.com/Hamplard-Hub/Hamplard--contracts/pull/1144">Hamplard contracts #1144</a> — versioned per-course certificate templates for Soroban course certificates.</li>
+        <li><a href="https://github.com/CredenceOrg/Credence-Contracts/pull/1990">Credence Contracts #1990</a> — bound the bond creation fee and reject zero-net bonds.</li>
+        <li><a href="https://github.com/QuickLendX/quicklendx-protocol/pull/3644">QuickLendX protocol #3644</a> — remove the duplicate payments module and carry fixes into the split files.</li>
+        <li><a href="https://github.com/Disciplr-Org/Disciplr-backend/pull/2065">Disciplr backend #2065</a> — serve S3 exports via a token route and test credential schema boundaries.</li>
+        <li><a href="https://github.com/Commitlabs-Org/Commitlabs-Frontend/pull/2273">Commitlabs Frontend #2273</a> — owner actions on the commitment detail page and spendable XLM limits.</li>
+        <li><a href="https://github.com/ASCTP/parabola/pull/245">Parabola #245</a> — batch payout service with CSV upload and approvals.</li>
+        <li><a href="https://github.com/prism-explorer/prism/pull/618">Prism #618</a> — return all invocations, failure, host errors and events in transaction responses.</li>
+        <li><a href="https://github.com/scout-off/scout-off-frontend/pull/1966">Scout Off frontend #1966</a> — mutation testing and a TypeDoc API reference site.</li>
+        <li><a href="https://github.com/TrusTrove/TrusTrove-contract/pull/1220">TrusTrove escrow #1220</a> — merged PR adding lock-ledger and cumulative pool-return read views, with legacy-storage and overflow tests.</li>
         <li><a href="https://github.com/AnchorNet-Org/AnchorNet-Frontend/pull/272">AnchorNet-Frontend #272</a> — stored-vs-system resolution handling and outside-provider guard tests.</li>
         <li><a href="https://github.com/drydocs/meridian/pull/397">meridian #397</a> — fix plus the decision documented in <code>CONTRIBUTING.md</code>.</li>
         <li><a href="https://github.com/milepost-labs/milepost/pull/60">milepost #60</a> — payee-verification and wallet-status guards.</li>
-        <li><a href="https://github.com/TrusTrove/TrusTrove-contract/pull/1220">TrusTrove escrow #1220</a> — open PR adding lock-ledger and cumulative pool-return read views, with legacy-storage and overflow tests.</li>
-        <li><a href="https://github.com/Deen-Bridge/dnb-ai/pull/891">dnb-ai #891</a> — open PR adding Malay and Urdu RTL support, direction metadata and browser rendering tests.</li>
         <li><a href="https://github.com/DayzLabs/stellar-upgrade-guard">stellar-upgrade-guard</a> — ongoing work on Soroban upgrade safety checks.</li>
       </ul>
     </td>
