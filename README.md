@@ -364,6 +364,7 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
       <h3>📦 Other Projects</h3>
       <ul>
         <li><a href="https://github.com/AyinkxLab/stellar-contract-platform">Stellar Contract Platform</a> — contract intelligence for Soroban.</li>
+        <li><a href="https://github.com/Ayinkx01/pigeonhole">Pigeonhole</a> — one Stellar contract that gives every invoice its own deposit address using muxed contract addresses.</li>
         <li><a href="https://github.com/StellarFoundry/soroban-security-scanner">Soroban Security Scanner</a> — deterministic security analysis for Soroban contracts.</li>
         <li><a href="https://github.com/StellarFoundry/stellar-devkit">Stellar DevKit</a> — developer tooling for Stellar and Soroban.</li>
         <li><a href="https://github.com/Ayinkx/drips-wave-helper">drips-wave-helper</a> — Python CLI that finds, ranks and drafts Stellar Wave applications.</li>
