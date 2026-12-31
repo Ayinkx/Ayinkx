@@ -408,7 +408,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 28.68px;
+        width: 29px;
       }
     }
     #Commits-rank-progress{
