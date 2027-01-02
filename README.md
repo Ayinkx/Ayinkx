@@ -343,7 +343,7 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
   <tr>
     <td width="50%" valign="top">
       <h3>🔗 Contributions</h3>
-      <p><strong>490+ merged pull requests</strong> across Stellar / Soroban repositories.</p>
+      <p><strong>540+ merged pull requests</strong> overall, including <strong>145+</strong> to Stellar / Soroban open-source repositories.</p>
       <ul>
         <li><a href="https://github.com/Hamplard-Hub/Hamplard--contracts/pull/1144">Hamplard contracts #1144</a> — versioned per-course certificate templates for Soroban course certificates.</li>
         <li><a href="https://github.com/CredenceOrg/Credence-Contracts/pull/1990">Credence Contracts #1990</a> — bound the bond creation fee and reject zero-net bonds.</li>
@@ -364,7 +364,9 @@ I'm **Lawal Olayinka Awal**, known online as **Ayinkx**. I build production APIs
       <h3>📦 Other Projects</h3>
       <ul>
         <li><a href="https://github.com/AyinkxLab/stellar-contract-platform">Stellar Contract Platform</a> — contract intelligence for Soroban.</li>
+        <li><a href="https://github.com/AyinkxLab/mybot">MyBot</a> — free, open-source AI assistant for Windows: files, shell, real Chrome control, background jobs and email, with no API key needed.</li>
         <li><a href="https://github.com/Ayinkx01/pigeonhole">Pigeonhole</a> — one Stellar contract that gives every invoice its own deposit address using muxed contract addresses.</li>
+        <li><a href="https://github.com/AyinkxLab/snapsplit">SnapSplit</a> — local receipt reader and bill splitter built on VisionPsy2-850M, running entirely on your machine.</li>
         <li><a href="https://github.com/StellarFoundry/soroban-security-scanner">Soroban Security Scanner</a> — deterministic security analysis for Soroban contracts.</li>
         <li><a href="https://github.com/StellarFoundry/stellar-devkit">Stellar DevKit</a> — developer tooling for Stellar and Soroban.</li>
         <li><a href="https://github.com/Ayinkx/drips-wave-helper">drips-wave-helper</a> — Python CLI that finds, ranks and drafts Stellar Wave applications.</li>
